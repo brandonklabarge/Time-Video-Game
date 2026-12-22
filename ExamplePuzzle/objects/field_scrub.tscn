@@ -1,0 +1,208 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_clpxi"]
+albedo_color = Color(0.8, 0.5, 1, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.8, 0.5, 1, 1)
+emission_energy_multiplier = 0.8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_j080r"]
+material = SubResource("StandardMaterial3D_clpxi")
+top_radius = 0.85
+bottom_radius = 0.85
+height = 0.1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o0agn"]
+albedo_color = Color(0.8, 0.5, 1, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.8, 0.5, 1, 1)
+emission_energy_multiplier = 0.8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_0pohx"]
+material = SubResource("StandardMaterial3D_o0agn")
+top_radius = 0.0
+bottom_radius = 0.35
+height = 0.45
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_wh53y"]
+material = SubResource("StandardMaterial3D_o0agn")
+top_radius = 0.35
+bottom_radius = 0.0
+height = 0.45
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nwm0x"]
+albedo_color = Color(0.55, 0.4, 0.26, 1)
+roughness = 0.85
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_mt4xr"]
+material = SubResource("StandardMaterial3D_nwm0x")
+top_radius = 0.4
+bottom_radius = 0.4
+height = 0.06
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_fatud"]
+material = SubResource("StandardMaterial3D_nwm0x")
+top_radius = 0.4
+bottom_radius = 0.4
+height = 0.06
+
+[sub_resource type="Animation" id="Animation_5yee8"]
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Floater:position:y")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.5, 3.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Floater:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.15, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(1, 1, 1), Vector3(1.4, 1.4, 1.4), Vector3(0.01, 0.01, 0.01)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Floater:rotation:y")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 12.566370614359172]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Disc:scale")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(1, 1, 1), Vector3(0.01, 1, 0.01)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Label:visible")
+tracks/4/interp = 0
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_bg25f"]
+length = 4.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Floater:rotation:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 6.283185307179586]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Floater:position:y")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1, 2, 3, 4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [1.5, 1.65, 1.5, 1.35, 1.5]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Floater:scale")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Disc:scale")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3cccu"]
+_data = {
+&"collect": SubResource("Animation_5yee8"),
+&"idle": SubResource("Animation_bg25f")
+}
+
+[node name="FieldScrub" type="Node3D" unique_id=1746213422]
+editor_description = "A pickup. idle loops; level.gd plays collect when Tick picks it up, then removes it."
+
+[node name="Disc" type="MeshInstance3D" parent="." unique_id=873164334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+mesh = SubResource("CylinderMesh_j080r")
+
+[node name="Floater" type="Node3D" parent="." unique_id=1360219827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="Top" type="MeshInstance3D" parent="Floater" unique_id=532675228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.23, 0)
+mesh = SubResource("CylinderMesh_0pohx")
+
+[node name="Bottom" type="MeshInstance3D" parent="Floater" unique_id=361026103]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.23, 0)
+mesh = SubResource("CylinderMesh_wh53y")
+
+[node name="FrameTop" type="MeshInstance3D" parent="Floater" unique_id=334219069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 0)
+mesh = SubResource("CylinderMesh_mt4xr")
+
+[node name="FrameBottom" type="MeshInstance3D" parent="Floater" unique_id=1931800064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.48, 0)
+mesh = SubResource("CylinderMesh_fatud")
+
+[node name="Label" type="Label3D" parent="." unique_id=2048035560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6, 0)
+billboard = 1
+no_depth_test = true
+modulate = Color(0.88, 0.7, 1, 1)
+text = "Winding Field"
+font_size = 56
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1860200816]
+libraries/ = SubResource("AnimationLibrary_3cccu")
+autoplay = &"idle"

@@ -1,0 +1,504 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rv8kl"]
+transparency = 1
+albedo_color = Color(0.25, 0.2, 0.05, 0.25)
+roughness = 0.85
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8h0wf"]
+material = SubResource("StandardMaterial3D_rv8kl")
+top_radius = 1.0
+bottom_radius = 1.0
+height = 0.02
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ncbi7"]
+albedo_color = Color(0.2, 0.17, 0.1, 1)
+roughness = 0.85
+
+[sub_resource type="SphereMesh" id="SphereMesh_ocbqr"]
+material = SubResource("StandardMaterial3D_ncbi7")
+radius = 0.1
+height = 0.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7re3t"]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.6)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_tqx34"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="BoxMesh" id="BoxMesh_m2ukl"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5ctge"]
+albedo_color = Color(1, 0.82, 0.2, 1)
+roughness = 0.85
+
+[sub_resource type="SphereMesh" id="SphereMesh_je80h"]
+material = SubResource("StandardMaterial3D_5ctge")
+radius = 0.1
+height = 0.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_o4h6t"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="BoxMesh" id="BoxMesh_t7so6"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="SphereMesh" id="SphereMesh_vlofy"]
+material = SubResource("StandardMaterial3D_5ctge")
+radius = 0.1
+height = 0.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_xoaef"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8q8xw"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="SphereMesh" id="SphereMesh_1crvq"]
+material = SubResource("StandardMaterial3D_ncbi7")
+radius = 0.1
+height = 0.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_hr7yw"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="BoxMesh" id="BoxMesh_662fq"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="SphereMesh" id="SphereMesh_mxh2s"]
+material = SubResource("StandardMaterial3D_5ctge")
+radius = 0.1
+height = 0.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_rkshx"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="BoxMesh" id="BoxMesh_x0cwc"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="SphereMesh" id="SphereMesh_7a2u8"]
+material = SubResource("StandardMaterial3D_5ctge")
+radius = 0.1
+height = 0.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_hbg5s"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="BoxMesh" id="BoxMesh_38wqt"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="SphereMesh" id="SphereMesh_03kdc"]
+material = SubResource("StandardMaterial3D_ncbi7")
+radius = 0.1
+height = 0.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_wfwf2"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qdhss"]
+material = SubResource("StandardMaterial3D_7re3t")
+size = Vector3(0.14, 0.01, 0.07)
+
+[sub_resource type="Animation" id="Animation_u6p04"]
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Swarm/Bee0:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.35, 0, 0), Vector3(0.24748737, 0.25, 0.24748737), Vector3(2.1430612e-17, 3.061516e-17, 0.35), Vector3(-0.24748737, -0.25, 0.24748737), Vector3(-0.35, -6.123032e-17, 4.2861224e-17), Vector3(-0.24748737, 0.25, -0.24748737), Vector3(-6.429183e-17, 9.1845477e-17, -0.35), Vector3(0.24748737, -0.25, -0.24748737), Vector3(0.35, -1.2246064e-16, -8.572245e-17)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Swarm/Bee0/WingL:rotation:z")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Swarm/Bee0/WingR:rotation:z")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Swarm/Bee1:position")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.248644, 0.08374704, 0.31333077), Vector3(0.39737615, 0.23555559, 0.04574046), Vector3(0.31333077, -0.08374704, -0.248644), Vector3(0.04574046, -0.23555559, -0.39737615), Vector3(-0.248644, 0.08374704, -0.31333077), Vector3(-0.39737615, 0.23555559, -0.04574046), Vector3(-0.31333077, -0.08374704, 0.248644), Vector3(-0.04574046, -0.23555559, 0.39737615), Vector3(0.248644, 0.08374704, 0.31333077)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Swarm/Bee1/WingL:rotation:z")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Swarm/Bee1/WingR:rotation:z")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Swarm/Bee2:position")
+tracks/6/interp = 2
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.10224094, -0.15781666, 0.43823144), Vector3(-0.3821717, 0.19389147, 0.23758115), Vector3(-0.43823144, 0.15781666, -0.10224094), Vector3(-0.23758115, -0.19389147, -0.3821717), Vector3(0.10224094, -0.15781666, -0.43823144), Vector3(0.3821717, 0.19389147, -0.23758115), Vector3(0.43823144, 0.15781666, 0.10224094), Vector3(0.23758115, -0.19389147, 0.3821717), Vector3(-0.10224094, -0.15781666, 0.43823144)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Swarm/Bee2/WingL:rotation:z")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Swarm/Bee2/WingR:rotation:z")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Swarm/Bee3:position")
+tracks/9/interp = 2
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.45203608, 0.21364972, 0.21368994), Vector3(-0.16853617, 0.12982216, 0.47073936), Vector3(0.21368994, -0.21364972, 0.45203608), Vector3(0.47073936, -0.12982216, 0.16853617), Vector3(0.45203608, 0.21364972, -0.21368994), Vector3(0.16853617, 0.12982216, -0.47073936), Vector3(-0.21368994, -0.21364972, -0.45203608), Vector3(-0.47073936, -0.12982216, -0.16853617), Vector3(-0.45203608, 0.21364972, 0.21368994)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Swarm/Bee3/WingL:rotation:z")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("Swarm/Bee3/WingR:rotation:z")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("Swarm/Bee4:position")
+tracks/12/interp = 2
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.49321714, -0.24479443, -0.24338624), Vector3(-0.17665711, 0.050751217, -0.5208572), Vector3(0.24338624, 0.24479443, -0.49321714), Vector3(0.5208572, -0.050751217, -0.17665711), Vector3(0.49321714, -0.24479443, 0.24338624), Vector3(0.17665711, 0.050751217, 0.5208572), Vector3(-0.24338624, 0.24479443, 0.49321714), Vector3(-0.5208572, -0.050751217, 0.17665711), Vector3(-0.49321714, -0.24479443, -0.24338624)]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("Swarm/Bee4/WingL:rotation:z")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7]
+}
+tracks/14/type = "value"
+tracks/14/imported = false
+tracks/14/enabled = true
+tracks/14/path = NodePath("Swarm/Bee4/WingR:rotation:z")
+tracks/14/interp = 1
+tracks/14/loop_wrap = true
+tracks/14/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7]
+}
+tracks/15/type = "value"
+tracks/15/imported = false
+tracks/15/enabled = true
+tracks/15/path = NodePath("Swarm/Bee5:position")
+tracks/15/interp = 2
+tracks/15/loop_wrap = true
+tracks/15/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.12647748, 0.24765185, -0.58651805), Vector3(-0.504164, -0.034184303, -0.32529783), Vector3(-0.58651805, -0.24765185, 0.12647748), Vector3(-0.32529783, 0.034184303, 0.504164), Vector3(0.12647748, 0.24765185, 0.58651805), Vector3(0.504164, -0.034184303, 0.32529783), Vector3(0.58651805, -0.24765185, -0.12647748), Vector3(0.32529783, 0.034184303, -0.504164), Vector3(-0.12647748, 0.24765185, -0.58651805)]
+}
+tracks/16/type = "value"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("Swarm/Bee5/WingL:rotation:z")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7]
+}
+tracks/17/type = "value"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Swarm/Bee5/WingR:rotation:z")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7]
+}
+tracks/18/type = "value"
+tracks/18/imported = false
+tracks/18/enabled = true
+tracks/18/path = NodePath("Swarm/Bee6:position")
+tracks/18/interp = 2
+tracks/18/loop_wrap = true
+tracks/18/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.41255036, -0.22189176, -0.5022969), Vector3(0.6468947, -0.115169644, -0.063460395), Vector3(0.5022969, 0.22189176, 0.41255036), Vector3(0.063460395, 0.115169644, 0.6468947), Vector3(-0.41255036, -0.22189176, 0.5022969), Vector3(-0.6468947, -0.115169644, 0.063460395), Vector3(-0.5022969, 0.22189176, -0.41255036), Vector3(-0.063460395, 0.115169644, -0.6468947), Vector3(0.41255036, -0.22189176, -0.5022969)]
+}
+tracks/19/type = "value"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Swarm/Bee6/WingL:rotation:z")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7, -0.5, 0.7]
+}
+tracks/20/type = "value"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("Swarm/Bee6/WingR:rotation:z")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 1, 1.05, 1.1, 1.15, 1.2, 1.25, 1.3, 1.35, 1.4, 1.45, 1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7, 0.5, -0.7]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_d0vsf"]
+_data = {
+&"buzz": SubResource("Animation_u6p04")
+}
+
+[node name="BeeSwarm" type="Node3D" unique_id=1209070384]
+editor_description = "A bee swarm. bee_swarm.gd moves the whole scene along its flight path and plays buzz at world-clock speed (frozen when time stops, backwards when rewinding). The sting radius (1 m) is set in bee_swarm.gd."
+
+[node name="Shadow" type="MeshInstance3D" parent="." unique_id=854859518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_8h0wf")
+
+[node name="Swarm" type="Node3D" parent="." unique_id=617317659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="Bee0" type="Node3D" parent="Swarm" unique_id=123121111]
+
+[node name="Body" type="MeshInstance3D" parent="Swarm/Bee0" unique_id=410525875]
+transform = Transform3D(1, 0, 0, 0, 0.85, 0, 0, 0, 1.25, 0, 0, 0)
+mesh = SubResource("SphereMesh_ocbqr")
+
+[node name="WingL" type="MeshInstance3D" parent="Swarm/Bee0" unique_id=2056479071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_tqx34")
+
+[node name="WingR" type="MeshInstance3D" parent="Swarm/Bee0" unique_id=958404327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_m2ukl")
+
+[node name="Bee1" type="Node3D" parent="Swarm" unique_id=1092332310]
+
+[node name="Body" type="MeshInstance3D" parent="Swarm/Bee1" unique_id=1823116511]
+transform = Transform3D(1, 0, 0, 0, 0.85, 0, 0, 0, 1.25, 0, 0, 0)
+mesh = SubResource("SphereMesh_je80h")
+
+[node name="WingL" type="MeshInstance3D" parent="Swarm/Bee1" unique_id=2096372900]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_o4h6t")
+
+[node name="WingR" type="MeshInstance3D" parent="Swarm/Bee1" unique_id=676872544]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_t7so6")
+
+[node name="Bee2" type="Node3D" parent="Swarm" unique_id=277723241]
+
+[node name="Body" type="MeshInstance3D" parent="Swarm/Bee2" unique_id=1035461256]
+transform = Transform3D(1, 0, 0, 0, 0.85, 0, 0, 0, 1.25, 0, 0, 0)
+mesh = SubResource("SphereMesh_vlofy")
+
+[node name="WingL" type="MeshInstance3D" parent="Swarm/Bee2" unique_id=1839657111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_xoaef")
+
+[node name="WingR" type="MeshInstance3D" parent="Swarm/Bee2" unique_id=1626935465]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_8q8xw")
+
+[node name="Bee3" type="Node3D" parent="Swarm" unique_id=1148087747]
+
+[node name="Body" type="MeshInstance3D" parent="Swarm/Bee3" unique_id=1044769471]
+transform = Transform3D(1, 0, 0, 0, 0.85, 0, 0, 0, 1.25, 0, 0, 0)
+mesh = SubResource("SphereMesh_1crvq")
+
+[node name="WingL" type="MeshInstance3D" parent="Swarm/Bee3" unique_id=1997146502]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_hr7yw")
+
+[node name="WingR" type="MeshInstance3D" parent="Swarm/Bee3" unique_id=1143396415]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_662fq")
+
+[node name="Bee4" type="Node3D" parent="Swarm" unique_id=1164455722]
+
+[node name="Body" type="MeshInstance3D" parent="Swarm/Bee4" unique_id=609995511]
+transform = Transform3D(1, 0, 0, 0, 0.85, 0, 0, 0, 1.25, 0, 0, 0)
+mesh = SubResource("SphereMesh_mxh2s")
+
+[node name="WingL" type="MeshInstance3D" parent="Swarm/Bee4" unique_id=1578983784]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_rkshx")
+
+[node name="WingR" type="MeshInstance3D" parent="Swarm/Bee4" unique_id=650462306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_x0cwc")
+
+[node name="Bee5" type="Node3D" parent="Swarm" unique_id=1167894246]
+
+[node name="Body" type="MeshInstance3D" parent="Swarm/Bee5" unique_id=723010434]
+transform = Transform3D(1, 0, 0, 0, 0.85, 0, 0, 0, 1.25, 0, 0, 0)
+mesh = SubResource("SphereMesh_7a2u8")
+
+[node name="WingL" type="MeshInstance3D" parent="Swarm/Bee5" unique_id=1834153217]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_hbg5s")
+
+[node name="WingR" type="MeshInstance3D" parent="Swarm/Bee5" unique_id=952281801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_38wqt")
+
+[node name="Bee6" type="Node3D" parent="Swarm" unique_id=1518240875]
+
+[node name="Body" type="MeshInstance3D" parent="Swarm/Bee6" unique_id=2711491]
+transform = Transform3D(1, 0, 0, 0, 0.85, 0, 0, 0, 1.25, 0, 0, 0)
+mesh = SubResource("SphereMesh_03kdc")
+
+[node name="WingL" type="MeshInstance3D" parent="Swarm/Bee6" unique_id=2147020561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_wfwf2")
+
+[node name="WingR" type="MeshInstance3D" parent="Swarm/Bee6" unique_id=1747623603]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09, 0.07, 0)
+cast_shadow = 0
+mesh = SubResource("BoxMesh_qdhss")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2144821204]
+libraries/ = SubResource("AnimationLibrary_d0vsf")
+autoplay = &"buzz"

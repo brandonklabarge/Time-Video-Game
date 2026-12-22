@@ -1,0 +1,11 @@
+# Godot cache and imports (rebuilt automatically)
+.godot/
+
+# Godot .NET build output
+.mono/
+data_*/
+mono_crash.*.json
+
+# Exports
+export/
+*.tmp

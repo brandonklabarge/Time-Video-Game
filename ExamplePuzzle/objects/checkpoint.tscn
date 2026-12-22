@@ -1,0 +1,121 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_och8j"]
+albedo_color = Color(0.5, 0.8, 1, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.5, 0.8, 1, 1)
+emission_energy_multiplier = 0.8
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_bd582"]
+material = SubResource("StandardMaterial3D_och8j")
+top_radius = 0.85
+bottom_radius = 0.85
+height = 0.1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t1bj6"]
+albedo_color = Color(0.3, 0.3, 0.32, 1)
+roughness = 0.85
+
+[sub_resource type="BoxMesh" id="BoxMesh_md0ld"]
+material = SubResource("StandardMaterial3D_t1bj6")
+size = Vector3(0.12, 1.4, 0.12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tctsx"]
+albedo_color = Color(0.75, 0.9, 1, 1)
+roughness = 0.85
+emission_enabled = true
+emission = Color(0.75, 0.9, 1, 1)
+emission_energy_multiplier = 0.8
+
+[sub_resource type="SphereMesh" id="SphereMesh_hbg4i"]
+material = SubResource("StandardMaterial3D_tctsx")
+radius = 0.15
+height = 0.3
+
+[sub_resource type="Animation" id="Animation_ccu32"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("LampPost/Light:light_energy")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("LampPost/Lamp:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_btkjv"]
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("LampPost/Light:light_energy")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 2.5, 1.4]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("LampPost/Lamp:scale")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(1, 1, 1), Vector3(1.8, 1.8, 1.8), Vector3(1.25, 1.25, 1.25)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yiwql"]
+_data = {
+&"RESET": SubResource("Animation_ccu32"),
+&"lit": SubResource("Animation_btkjv")
+}
+
+[node name="Checkpoint" type="Node3D" unique_id=1233359901]
+editor_description = "A checkpoint. level.gd plays lit when Tick first reaches it."
+
+[node name="Disc" type="MeshInstance3D" parent="." unique_id=697013259]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 0)
+mesh = SubResource("CylinderMesh_bd582")
+
+[node name="LampPost" type="Node3D" parent="." unique_id=716627845]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0, -0.75)
+
+[node name="Pole" type="MeshInstance3D" parent="LampPost" unique_id=927102215]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
+mesh = SubResource("BoxMesh_md0ld")
+
+[node name="Lamp" type="MeshInstance3D" parent="LampPost" unique_id=1344155947]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.45, 0)
+mesh = SubResource("SphereMesh_hbg4i")
+
+[node name="Light" type="OmniLight3D" parent="LampPost" unique_id=144414739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.45, 0)
+light_color = Color(0.75, 0.9, 1, 1)
+light_energy = 0.0
+omni_range = 4.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=162504313]
+libraries/ = SubResource("AnimationLibrary_yiwql")

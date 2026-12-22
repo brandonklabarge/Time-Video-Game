@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://c3jfhokcei7no"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ui18e"]
+albedo_color = Color(0.2630208, 0.13580015, 0.101506166, 1)
+
+[node name="Box" type="Node3D" unique_id=1120607595]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1634126963]
+use_collision = true
+material = SubResource("StandardMaterial3D_ui18e")

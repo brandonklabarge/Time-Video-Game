@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bupk1pewdfogu"]
+
+[ext_resource type="Script" uid="uid://byqk6s1ocs8yw" path="res://objects/textures/battery.gd" id="1_37vsu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gyps4"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_37vsu"]
+albedo_color = Color(0.5104166, 0.4287896, 0.09051246, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uliqq"]
+size = Vector3(0.34796143, 0.6098938, 0.3112793)
+
+[node name="Battery" type="Area3D" unique_id=626774214]
+script = ExtResource("1_37vsu")
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=361373658]
+radius = 0.175
+height = 0.7
+material = SubResource("StandardMaterial3D_gyps4")
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="." unique_id=1305803575]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.36506498, 0)
+radius = 0.041
+height = 0.045
+material = SubResource("StandardMaterial3D_37vsu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1364875526]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.016174883, 0.02244544, 0.020629883)
+shape = SubResource("BoxShape3D_uliqq")
